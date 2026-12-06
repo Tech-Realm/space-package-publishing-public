@@ -1,0 +1,13 @@
+refs:
+  - url: "https://packaging.python.org/en/latest/specifications/name-normalization/"
+    rights: "PyPA spec: name normalization (link only)"
+  - url: "https://packaging.python.org/en/latest/specifications/version-specifiers/"
+    rights: "PyPA spec: version specifiers / PEP 440 (link only)"
+  - url: "https://docs.pypi.org/api/json/"
+    rights: "PyPI JSON API docs (link only)"
+  - url: "https://docs.pypi.org/trusted-publishers/creating-a-project-through-oidc/"
+    rights: "PyPI docs: create a project through a pending trusted publisher (link only)"
+  - url: "https://peps.python.org/pep-0541/"
+    rights: "PEP 541: package index name retention (link only)"
+  - url: "https://pypi.org/help/#file-name-reuse"
+    rights: "PyPI help: file name reuse (link only)"

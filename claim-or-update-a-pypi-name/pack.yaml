@@ -1,0 +1,43 @@
+name: claim-or-update-a-pypi-name
+version: 1.0.0
+category: dev-tools
+summary: "Before you upload: check a PyPI/TestPyPI name (PEP 503 normalization, PEP 508 syntax, taken or free) and plan the next version (refuses versions that exist, were deleted, or sort older than the latest)."
+needs:
+  env: [PYPI_TOKEN]
+  tools: [python3]
+tested_with: [claude-opus-5-5]
+license: MIT
+rights: "Our own code and spec."
+status: tested
+public_candidate: true
+routes:
+  - id: json-api
+    cost: free
+    needs: {env: [], tools: [python3]}
+    run: "python3 code/pypi_name.py status <name>; python3 code/pypi_name.py plan <name> <version>"
+    note: "own machine + the public read-only PyPI JSON API; no account"
+  - id: claim-by-upload
+    cost: free
+    needs: {env: [PYPI_TOKEN], tools: [python3, uvx]}
+    run: "run publish-python-package-to-pypi with the new name (the first upload claims it)"
+    note: "or register a pending trusted publisher on pypi.org to reserve the name from CI without a token"
+level: L2
+outcome_id: claim-or-update-a-pypi-name
+outcome: "A go/no-go for a name and version: normalized name, taken or available on pypi.org/test.pypi.org, and a version that is new and newest (or the reason it is refused)."
+inputs: "NAME, VERSION; --test for test.pypi.org"
+tools: "python3 (stdlib only)"
+compute: hosted
+domain_knowledge: "spec/SPEC.md"
+evidence: "outcome/results.json (run r_03d65ff94f, route json-api, 2026-12-04; 5 checks passed)"
+compatibility: "any OS with python3.9+"
+paid_required: false
+own_route: none
+keys_required: required
+permissions:
+  network: ["docs.pypi.org", "pypi.org", "test.pypi.org"]
+  paths: {read: ["outcome/fixtures/"], write: ["none"]}
+  keys: ["PYPI_TOKEN"]
+  compute: hosted
+  machine: ["any"]
+  side_effects: ["none"]
+  derived: "static scan of routes, code/ and outcome/checks.yaml by _tools/permissions.py; reviewer confirms"

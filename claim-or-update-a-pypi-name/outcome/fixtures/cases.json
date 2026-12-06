@@ -1,0 +1,6 @@
+{
+  "normalize": [["Foo_Bar.baz", "foo-bar-baz"], ["LogicPacks", "logicpacks"], ["a--b__c..d", "a-b-c-d"], ["hello-lp-pkg", "hello-lp-pkg"], ["Zope.Interface", "zope-interface"]],
+  "valid": [["logicpacks", true], ["hello-lp-pkg", true], ["a", true], ["-bad", false], ["bad-", false], ["has space", false], ["ünï", false], ["x.y_z-1", true]],
+  "bump": [["1.0.5", "patch", "1.0.6"], ["1.0.6", "minor", "1.1.0"], ["1.9.3", "major", "2.0.0"], ["2.0", "patch", "2.0.1"]],
+  "order": [["1.0.9", "1.0.10"], ["1.0.0rc1", "1.0.0"], ["1.0.0a1", "1.0.0b1"], ["1.0.0", "1.0.0.post1"], ["1.0.0.dev1", "1.0.0"], ["0.9", "1.0"]]
+}

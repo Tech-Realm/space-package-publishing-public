@@ -1,0 +1,105 @@
+{
+  "1.0.0": {
+    "at": "2026-12-04",
+    "cost": {
+      "api_usd": null,
+      "compute_secs_avg": 4.72
+    },
+    "env": "darwin-a8f040c2",
+    "failed": [],
+    "history": [
+      {
+        "at": "2026-12-04T11:01:50",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "json-api",
+        "run": "r_15c31c42fe",
+        "secs": 3.01
+      },
+      {
+        "at": "2026-12-04T11:01:53",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "json-api",
+        "run": "r_22b5d9e8c1",
+        "secs": 3.01
+      },
+      {
+        "at": "2026-12-04T11:01:56",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "json-api",
+        "run": "r_03d65ff94f",
+        "secs": 3.09
+      },
+      {
+        "at": "2026-12-04T18:00:05",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "json-api",
+        "run": "r_26f1f2c3ba",
+        "secs": 4.07
+      },
+      {
+        "at": "2026-12-04T18:00:09",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "json-api",
+        "run": "r_ec4b03e241",
+        "secs": 4.76
+      },
+      {
+        "at": "2026-12-04T18:00:13",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "json-api",
+        "run": "r_9a926df766",
+        "secs": 3.64
+      },
+      {
+        "at": "2026-12-04T18:12:54",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "json-api",
+        "run": "r_5bf026446a",
+        "secs": 7.39
+      },
+      {
+        "at": "2026-12-04T18:13:01",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "json-api",
+        "run": "r_51cbfdde28",
+        "secs": 7.11
+      },
+      {
+        "at": "2026-12-04T18:13:08",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "json-api",
+        "run": "r_835a0c09f6",
+        "secs": 6.39
+      }
+    ],
+    "inputs": "default",
+    "ok": true,
+    "passed": 5,
+    "reliability": {
+      "ok": 9,
+      "total": 9
+    },
+    "route": "json-api",
+    "run": "r_835a0c09f6",
+    "secs": 6.39,
+    "total": 5
+  }
+}

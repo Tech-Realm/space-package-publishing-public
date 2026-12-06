@@ -1,0 +1,9 @@
+id: package-publishing-public
+title: "Package publishing (public packs)"
+category: dev-tools
+category_title: "Dev tools"
+visibility: public-approved
+owner: waleed
+description: "Public packs from the package-publishing space: 6 reviewed public-candidate packs."
+license: MIT
+env: [NOTARY_ISSUER, NOTARY_KEY, NOTARY_KEY_ID, NOTARY_VIA, NPM_TOKEN, PYPI_TOKEN, SIGN_ID, TESTPYPI_TOKEN]
